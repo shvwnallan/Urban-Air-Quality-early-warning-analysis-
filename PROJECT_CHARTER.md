@@ -52,4 +52,4 @@ The supplied CSV has 128,323 observations and 88 columns, spans 24 Apr–29 Nov 
 
 ## Confirm before final submission
 
-Confirm stakeholder/decision, join and forecast rules, source terms, and any operational thresholds. User reports four group members, while the brief says groups of three; confirm instructor approval and document it if required.
+Confirm stakeholder/decision, join and forecast rules, source terms, and any operational thresholds. The group has four members, while the brief says groups of three; confirm instructor approval and document it if required.
