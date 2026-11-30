@@ -1,0 +1,8 @@
+Audit_Metric,Result
+input_rows,128323
+output_rows,128323
+exact_duplicate_rows_removed,0
+duplicate_city_timestamp_rows_removed,0
+invalid_coordinate_rows,0
+timestamp_parse_failures,0
+weather_air_lag_over_60m_rows,0

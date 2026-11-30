@@ -1,0 +1,30 @@
+
+LOCATION BIAS AUDIT
+
+Dataset observations: 128,323
+
+Countries represented: 209
+
+Cities represented: 599
+
+Invalid geographical coordinates:
+0
+
+Station types:
+{'stations': 128323}
+
+City coverage is not uniform.
+
+The dataset uses selected cities rather than a
+representative sample of all urban neighbourhoods.
+
+The station_type field should not be interpreted
+as evidence of roadside or background monitoring.
+
+Wind direction and speed are available, but
+emission-source locations are unavailable.
+
+Consequently, geographical comparisons should
+be interpreted as differences between selected
+city observations rather than complete population
+exposure measurements.
