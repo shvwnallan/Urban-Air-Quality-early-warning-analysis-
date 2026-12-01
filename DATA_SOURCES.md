@@ -79,8 +79,7 @@ The source CSV and current notebook do not establish the following; obtain them 
 - The OpenWeather subscription/account plan and applicable terms at the time of collection, including whether those terms permit sharing the derived data or outputs in a public GitHub repository.
   
 - The exact GeoNames archive/table names and download date/version. The source label points to `cities15000` and `countryInfo`, but the source files are not included in the repository.
-- 
-- Collection/acquisition script or manual procedure, re
+
 
 
 
