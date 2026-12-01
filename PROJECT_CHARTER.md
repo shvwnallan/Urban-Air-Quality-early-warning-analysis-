@@ -4,7 +4,7 @@
 
 ## Decision and stakeholder
 
-**Option:** DSA 2050 Option 02; “When and where do pollution levels pose higher exposure risk?”
+**Option:** “When and where do pollution levels pose higher exposure risk?”
 
 **Stakeholder (proposed):** An air-quality/environmental-health planning team choosing where and when to prioritize monitoring or analyst review. No actual stakeholder is named in the brief or dataset; confirm with the group and, if possible, the stakeholder.
 
